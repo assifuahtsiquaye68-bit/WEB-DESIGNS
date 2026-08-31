@@ -4,6 +4,27 @@
     box-sizing: border-box;
 }
 
+:root {
+    --header-bg: #f0f8ff;
+    --body-bg: #ffffff;
+    --nav-bg: rgb(228, 228, 228);
+    --hover: rgb(214, 214, 214);
+    --text: #000000;
+    --font-color:#000000;
+    --title-h1: #080808;
+    --bg: ;
+}
+
+.dark {
+    --header-bg: #0f0f0f;
+    --body-bg: #0e0e0e;
+    --nav-bg: #ffb833;
+    --hover: #e4b868;
+    --text: #000000;
+    --font-color: #ffffff;
+    --title-h1: #ffffff;
+}
+
 /*------------main-------------*/
 main {
     display: flex;
@@ -197,6 +218,9 @@ input {
    background-color: rgb(216, 214, 214);
 }
 
+.description-icon {
+    width: 14px;
+}
 
 
 /*---------------MEDIA QUERY-----------------*/

@@ -33,7 +33,7 @@ main {
 }
 
 .the-team-box {
-    width: 80%;
+    width: 90%;
     margin: 20px auto;
     border: 1px solid red;
     display: flex;
@@ -73,8 +73,8 @@ main {
 .programme-host {
     border: 1px solid grey;
     border-radius: 10px;
-    width: 15vw;
-    height: 20vh;
+    width: 12vw;
+    height: 25vh;
     /* display: flex; */
     /* flex-direction: column; */
     /* justify-content: flex-end; */
@@ -108,7 +108,7 @@ img {
 }
 
 .programme-details {
-    border: 1px solid grey;
+    /* border: 1px solid grey; */
     border-radius: 10px 15px;
     padding: 10px 20px;
     width: fit-content;
